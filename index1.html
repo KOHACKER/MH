@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Josh | Portifolio | About</title>
+    <link rel="shortcut icon" href="image.png" type="image/x-icon">
+</head>
+<style>
+    body {
+        background: rgb(0, 19, 19);
+        display: flex;
+        content: space-between;
+        text-align: center;
+        align-items: center;
+        color: aqua;
+        font-size: larger;
+    }
+   div {
+    width: 50%;
+    height: 60vh;
+    background-color: teal;
+    border-radius: 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    box-shadow: -20px -20px 10px 5px rgb(7, 7, 7);
+    position: absolute;
+    top: 20%;
+    left: 25%;
+    overflow: scroll;
+    border: 3px solid bisque;
+   }
+    select {
+        background-color: rgb(0, 66, 66);
+        width: 150px;
+        height: 40px;
+        border-radius: 10px;
+        animation: grow 20s infinite;
+    }
+    
+    footer {
+        position: absolute;
+        bottom: 10px;
+        left: 40%;
+    }
+    @keyframes grow {
+        10% {
+            box-shadow: 0px 0px 40px yellow;
+        }
+        20% {
+            box-shadow: 0px 0px 40px green;
+        }
+        30% {
+            box-shadow: 0px 0px 20px gold;
+        }
+        40% {
+            box-shadow: 0px 0px 20px lightsalmon;
+        }
+        50% {
+            box-shadow: 0px 0px 40px blue;
+        }
+        60% {
+            box-shadow: 0px 0px 40px navy;
+        }
+        70% {
+            box-shadow: 0px 0px 40px blueviolet;
+        }
+        80% {
+            box-shadow: 0px 0px 20px purple;
+        }
+        90% {
+            box-shadow: 0px 0px 40px orangered;
+        }
+        100% {
+            box-shadow: 0px 0px 40px orange;
+        }
+    }
+     @keyframes grow-b {
+        0% {
+            text-shadow: 0px 0px 40px yellow;
+        }
+        50% {
+            text-shadow: 0px 0px 40px green;
+        }
+        100% {
+            text-shadow: 0px 0px 20px gold;
+        }}
+    a {
+        width: 200px;
+        height: auto;
+        position: absolute;
+        bottom: 10%;
+        animation: grow 20s infinite;
+        border-radius: 30px;
+        left: 32%;
+        padding: 20px;
+        background-color: rgb(0, 50, 83);
+        color: antiquewhite;
+        text-decoration: none;
+    }
+    p {
+        position: absolute;
+        bottom: -7%;
+        font-weight: 100;
+        color: blanchedalmond;
+        display: none;
+    }
+    strong {
+        position: absolute;
+        top: 5%;
+        left: 40%;
+        font-size: 35px;
+        color: bisque;
+        animation: grow-b 20s infinite;
+    }
+    @media screen and (max-width: 500px) {
+        div {
+    width: 80%;
+    height: 60vh;
+    background-color: teal;
+    border-radius: 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    box-shadow: -20px -20px 10px 5px rgb(7, 7, 7);
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    overflow: scroll;
+    border: 3px solid bisque;
+   }
+   strong {
+    position: absolute;
+        top: 5%;
+        left: 30%;
+   }
+    a {
+        width: 200px;
+        height: auto;
+        position: absolute;
+        bottom: 10%;
+        animation: grow 20s infinite;
+        border-radius: 30px;
+        left: 15%;
+        padding: 20px;
+        background-color: rgb(0, 50, 83);
+        color: antiquewhite;
+        text-decoration: none;
+    }
+    p {
+        position: absolute;
+        bottom: -7%;
+        font-weight: 100;
+        color: blanchedalmond;
+        display: block;
+    }
+    
+    }
+    @media screen and (max-width: 900px) {
+        p {
+        position: absolute;
+        bottom: -7%;
+        font-weight: 100;
+        color: blanchedalmond;
+        display: block;
+    }
+        
+    .div {
+    width: 80%;
+    height: 60vh;
+    background-color: teal;
+    border-radius: 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    box-shadow: -20px -20px 10px 5px rgb(7, 7, 7);
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    overflow: scroll;
+    border: 3px solid bisque;
+   }
+    }
+    
+</style>
+<body>
+    <div>
+         <strong>SET UP</strong>
+
+        <label for="level">Select you jealousy level</label>
+        <select name="level" id="level">
+            <option value="0">Default Level</option>
+            <option value="1">Basic (beginner)</option>
+            <option value="2">Middle</option>
+            <option value="3">Expert</option>
+        </select>
+    
+        <label for="level">Select your jealousy Langauge</label>
+        <select name="level" id="level">
+            <option value="0">Default Language</option>
+            <option value="1">jealousy English</option>
+            <option value="2">jealousy UK-English</option>
+            <option value="3">Choose for me</option>
+        </select>
+        <a href="home.html">Save and continue</a>
+        <p>Hint: slide left to see all boxes crearly</p>
+    </div>
+    
+</body>
+</html>
